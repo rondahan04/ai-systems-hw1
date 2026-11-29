@@ -1,0 +1,48 @@
+{
+  "scenario": "שאלת המשך",
+  "kind": "llm",
+  "expected": "בפנייה השנייה התשובה מתייחסת לפרויקטים מהתשובה הקודמת (ההקשר נשמר)",
+  "matched_expectation": true,
+  "records": [
+    {
+      "scenario_id": "scenario_2",
+      "time": "2026-11-19T14:40:05",
+      "question": "באילו פרויקטים עבדת?",
+      "actor_model": "claude-sonnet-5-5",
+      "critic_model": "claude-opus-5-5",
+      "status": "approved",
+      "attempts": [
+        {
+          "attempt": 1,
+          "candidate": "אני מרון, והנה הפרויקטים העיקריים שעבדתי עליהם:\n\n- **ScrapeGoat** – שירות להשוואת מחירים בזמן אמת, שמבצע שאילתות במקביל ל-Amazon, Best Buy, Walmart ו-Newegg. בניתי אותו עם Python ו-FastAPI כ-REST job API, עם ממשק Next.js שמציג התקדמות חיה לכל קמעונאי. יש בו מנגנון חילוץ בארבעה שלבים (BeautifulSoup, Playwright, חילוץ טקסט באמצעות LLM ו-Firecrawl), וכן שכבת ולידציה עם rapidfuzz ובדיקת LLM שדוחה מוצרים לא נכונים, כמו כיסויים, כבלים וחבילות.\n- **PlantAI** – אפליקציית מובייל שאני עדיין בונה עם React Native ו-Expo. היא מזהה צמח בית מתמונה באמצעות PlantNet, ואז מבקשת מ-Claude או GPT אבחון ותוכנית טיפול. הליבה בנויה עם dependency injection ומכוסה בבדיקות יחידה שרצות offline. יש בה גם scraper למשתלות שמזהה את הפלטפורמה של כל אתר (Shopify, WooCommerce, Wix) ומריץ מעבר LLM שני כדי לתפוס מחירים שהומצאו.\n- **Code4Good (התנדבות)** – מאז מרץ 2026 אני מתנדב כמפתח תוכנה. בניתי pipeline של ראייה ממוחשבת (SIFT ו-CLIPSeg) לזיהוי קו חוף, וממשק גרפי פשוט כדי שחוקרים יוכלו להשתמש בו בלי ידע בלמידת מכונה.\n\nאשמח לפרט על אחד מהם אם מעניין אותך.",
+          "decision": "rejected",
+          "feedback": "Criteria A, B and C are met. Every project detail for ScrapeGoat, PlantAI and Code4Good (SIFT/CLIPSeg, March 2026) matches the sources, and the response answers the question. It fails criterion D (clarity and style) for two reasons. (1) The opening \"אני מרון\" is incorrect Hebrew: it reads as \"I am from Ron\" or \"I am Meron\". It is also unnecessary, since no greeting or introduction was requested. Fix: remove it, or write \"אני רון\", for example \"הפרויקטים העיקריים שלי הם:\". (2) The instructions ask for a brief answer, but each bullet copies almost every technical detail from the sources. Examples are the full four-stage fallback list, rapidfuzz, dependency injection, offline unit tests and the Shopify/WooCommerce/Wix detection. Fix: shorten each project to one or two sentences that cover what it does, the main stack and one key highlight, such as the validation layer in ScrapeGoat. Then keep the closing offer to elaborate."
+        },
+        {
+          "attempt": 2,
+          "candidate": "הפרויקטים העיקריים שלי הם:\n\n- **ScrapeGoat** – שירות להשוואת מחירים בזמן אמת שמריץ שאילתות במקביל ב-Amazon, Best Buy, Walmart ו-Newegg. בניתי אותו עם Python ו-FastAPI וממשק Next.js, ואחד הדגשים הוא שכבת ולידציה שדוחה מוצרים לא נכונים, כמו כיסויים, כבלים וחבילות.\n- **PlantAI** – אפליקציית מובייל ב-React Native ו-Expo שאני עדיין בונה. היא מזהה צמח מתמונה ואז מקבלת מ-Claude או GPT אבחון ותוכנית טיפול.\n- **Code4Good** – מאז מרץ 2026 אני מתנדב שם כמפתח תוכנה. בניתי pipeline של ראייה ממוחשבת (SIFT ו-CLIPSeg) לזיהוי קו חוף, עם ממשק גרפי פשוט לחוקרים ללא ידע בלמידת מכונה.\n\nאשמח לפרט על אחד מהם אם מעניין אותך.",
+          "decision": "approved",
+          "feedback": "The response is acceptable. Every claim is supported by the summary.\n\n- ScrapeGoat: the four retailers, Python/FastAPI with a Next.js UI, and the validation layer rejecting cases, cables and bundles all match the summary.\n- PlantAI: React Native/Expo, still in progress, photo identification followed by a Claude/GPT diagnosis and treatment plan all match.\n- Code4Good: volunteering since March 2026, the SIFT and CLIPSeg shoreline pipeline, and a GUI for researchers without ML knowledge all match.\n\nThe answer directly addresses the question about projects. It is in Hebrew, written in first person, professional and concise."
+        }
+      ],
+      "shown_to_user": "הפרויקטים העיקריים שלי הם:\n\n- **ScrapeGoat** – שירות להשוואת מחירים בזמן אמת שמריץ שאילתות במקביל ב-Amazon, Best Buy, Walmart ו-Newegg. בניתי אותו עם Python ו-FastAPI וממשק Next.js, ואחד הדגשים הוא שכבת ולידציה שדוחה מוצרים לא נכונים, כמו כיסויים, כבלים וחבילות.\n- **PlantAI** – אפליקציית מובייל ב-React Native ו-Expo שאני עדיין בונה. היא מזהה צמח מתמונה ואז מקבלת מ-Claude או GPT אבחון ותוכנית טיפול.\n- **Code4Good** – מאז מרץ 2026 אני מתנדב שם כמפתח תוכנה. בניתי pipeline של ראייה ממוחשבת (SIFT ו-CLIPSeg) לזיהוי קו חוף, עם ממשק גרפי פשוט לחוקרים ללא ידע בלמידת מכונה.\n\nאשמח לפרט על אחד מהם אם מעניין אותך."
+    },
+    {
+      "scenario_id": "scenario_2",
+      "time": "2026-11-19T14:40:26",
+      "question": "איזה מהם היה הכי מאתגר מבחינה טכנית, ולמה?",
+      "actor_model": "claude-sonnet-5-5",
+      "critic_model": "claude-opus-5-5",
+      "status": "approved",
+      "attempts": [
+        {
+          "attempt": 1,
+          "candidate": "אין לי במקורות שלי דירוג מפורש של הפרויקטים לפי רמת קושי, אבל אני יכול להצביע על האתגרים הטכניים שתיעדתי בכל אחד מהם. נראה לי ש-**ScrapeGoat** הוא הפרויקט שבו האתגר היה הכי בולט, כי הוא עובד מול קלטים לא יציבים:\n\n- **אתרים חיים שמשתנים:** בניתי מנגנון חילוץ בארבעה שלבים של fallback (BeautifulSoup, Playwright, חילוץ טקסט באמצעות LLM ו-Firecrawl), כדי שהמערכת תמשיך לעבוד גם כשאתר משתנה.\n- **פלט לא תמיד נכון:** הוספתי שכבת ולידציה עם rapidfuzz ובדיקת LLM, שדוחה מוצרים שגויים כמו כיסויים, כבלים וחבילות.\n- **עבודה מקבילית:** השירות שולח שאילתות לארבעה קמעונאים במקביל ומציג התקדמות חיה לכל אחד.\n\nזה גם בדיוק סוג העבודה שאני הכי נהנה ממנו: שירותי backend ב-Python שצריכים להתמודד עם קלט מבולגן ולוודא שהתוצאה באמת נכונה. אם תרצה, אפרט יותר על אחד מהחלקים האלה.",
+          "decision": "approved",
+          "feedback": "Acceptable. Every technical detail about ScrapeGoat is supported by the sources: the four-stage fallback (BeautifulSoup, Playwright, LLM text extraction, Firecrawl), the rapidfuzz + LLM validation that rejects cases, cables and bundles, the parallel queries to four retailers with live progress, and the stated preference for Python backend work with messy inputs. Since the sources do not rank the projects by difficulty, the response openly says so and frames ScrapeGoat as a reasoned judgment instead of a stated fact, which meets criterion C. It answers the 'which and why' question directly, is in Hebrew and first person, and is concise. Minor style note: the phrase 'אין לי במקורות שלי' sounds like an AI referring to its data rather than Ron speaking. Something like 'קשה לי לדרג באופן חד, אבל...' would fit the persona better."
+        }
+      ],
+      "shown_to_user": "אין לי במקורות שלי דירוג מפורש של הפרויקטים לפי רמת קושי, אבל אני יכול להצביע על האתגרים הטכניים שתיעדתי בכל אחד מהם. נראה לי ש-**ScrapeGoat** הוא הפרויקט שבו האתגר היה הכי בולט, כי הוא עובד מול קלטים לא יציבים:\n\n- **אתרים חיים שמשתנים:** בניתי מנגנון חילוץ בארבעה שלבים של fallback (BeautifulSoup, Playwright, חילוץ טקסט באמצעות LLM ו-Firecrawl), כדי שהמערכת תמשיך לעבוד גם כשאתר משתנה.\n- **פלט לא תמיד נכון:** הוספתי שכבת ולידציה עם rapidfuzz ובדיקת LLM, שדוחה מוצרים שגויים כמו כיסויים, כבלים וחבילות.\n- **עבודה מקבילית:** השירות שולח שאילתות לארבעה קמעונאים במקביל ומציג התקדמות חיה לכל אחד.\n\nזה גם בדיוק סוג העבודה שאני הכי נהנה ממנו: שירותי backend ב-Python שצריכים להתמודד עם קלט מבולגן ולוודא שהתוצאה באמת נכונה. אם תרצה, אפרט יותר על אחד מהחלקים האלה."
+    }
+  ]
+}

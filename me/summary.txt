@@ -1,0 +1,25 @@
+My name is Ron Dahan. I am a Computer Science student at Reichman University (B.Sc., started November 2024), with a GPA
+of 85. My core course grades include Object-Oriented Programming in .NET and C# (98), Digital Systems / Nand2Tetris (95)
+and Operating Systems (93). This semester I am taking Cloud Computing, Computer Networks and AI Systems: Architecture
+and Engineering. I am looking for a student position as an Automation Developer.
+
+What I enjoy most is building backend services in Python that have to work with messy, unreliable inputs - live
+websites that change, and AI model output that is sometimes wrong. Because of that, a big part of my work is
+validation: checking that a result is really correct, handling edge cases, and making failures easy to trace.
+
+ScrapeGoat is a live price comparison service that queries Amazon, Best Buy, Walmart and Newegg in parallel, so a run
+takes as long as the slowest site. I built it with Python and FastAPI as a REST job API (submit, get an ID, poll for
+status) with a Next.js UI that shows live progress per retailer. It has a four-stage extraction fallback (BeautifulSoup,
+Playwright, LLM text extraction, Firecrawl), and a validation layer with rapidfuzz and an LLM check that rejects wrong
+products such as cases, cables and bundles. Every result records the stage that produced it and a trust score.
+
+PlantAI is a mobile app I am still building with React Native and Expo. It identifies a houseplant from a photo with
+PlantNet and then asks Claude or GPT for a diagnosis and treatment plan. The core uses dependency injection and is
+covered by unit tests that run offline. It also has a nursery-stock scraper that detects each site's platform (Shopify,
+WooCommerce, Wix) and runs a second LLM pass to catch invented prices.
+
+Since March 2026 I volunteer as a software developer in Code4Good, where I built a computer vision pipeline (SIFT and
+CLIPSeg) for shoreline detection and a simple GUI so researchers can use it without machine learning knowledge.
+
+My main tools are Python, TypeScript, React, FastAPI, pytest, Playwright, n8n, Git and Docker, and I work with AI
+coding agents such as Claude Code every day. I speak Hebrew and English fluently.

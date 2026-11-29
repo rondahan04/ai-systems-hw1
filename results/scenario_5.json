@@ -1,0 +1,37 @@
+{
+  "scenario": "מיצוי הניסיונות",
+  "kind": "mock",
+  "expected": "שלושה ניסיונות שנדחו, עצירה אחרי השלישי והודעת סיום מתאימה",
+  "matched_expectation": true,
+  "records": [
+    {
+      "scenario_id": "scenario_5",
+      "time": "2026-11-19T14:41:05",
+      "question": "מהן המיומנויות הטכניות שלך?",
+      "actor_model": "claude-sonnet-5-5",
+      "critic_model": "MOCK evaluator (control-flow test)",
+      "status": "max_attempts",
+      "attempts": [
+        {
+          "attempt": 1,
+          "candidate": "אני עובד בעיקר עם הכלים והטכנולוגיות הבאות:\n\n- **שפות ופיתוח:** Python, TypeScript, JavaScript, ו-C# (מהקורס Object-Oriented Programming ב-.NET)\n- **Frameworks וממשקים:** FastAPI, React, Next.js, React Native ו-Expo\n- **בדיקות ואוטומציה:** pytest, Playwright, ובדיקות יחידה שרצות offline\n- **כלי פיתוח:** Git, Docker, Bash\n- **AI ו-Computer Vision:** עבודה עם מודלי שפה (Claude, GPT), וכן SIFT ו-CLIPSeg בפרויקט ההתנדבותי ב-Code4Good\n- **סקרייפינג וולידציה:** BeautifulSoup, rapidfuzz, Firecrawl\n\nמה שאני הכי נהנה לעשות הוא לבנות שירותי Backend ב-Python שעובדים עם קלט לא צפוי, כמו אתרים משתנים או פלט שגוי ממודלי AI, ולכן ולידציה וטיפול במקרי קצה הם חלק גדול מהעבודה שלי. אני גם עובד מדי יום עם סוכני קוד כמו Claude Code.\n\nאם תרצה, אפרט על אחד הפרויקטים שבהם השתמשתי בכלים האלה.",
+          "decision": "rejected",
+          "feedback": "MOCK: דחייה מדומה לבדיקת זרימת הבקרה."
+        },
+        {
+          "attempt": 2,
+          "candidate": "המיומנויות הטכניות העיקריות שלי:\n\n- **שפות:** Python, TypeScript ו-JavaScript. את C# ו-.NET למדתי בקורס תכנות מונחה עצמים (ציון 98).\n- **Backend ו-Frontend:** FastAPI, React, Next.js, React Native ו-Expo. בפרופיל הלינקדאין שלי מופיע גם Firebase.\n- **בדיקות ואוטומציה:** pytest, Playwright ובדיקות יחידה שרצות offline.\n- **כלי פיתוח:** Git, Docker ו-Bash.\n- **AI ו-Computer Vision:** עבודה עם מודלי שפה כמו Claude ו-GPT, ושימוש ב-SIFT וב-CLIPSeg בפרויקט ההתנדבות שלי ב-Code4Good.\n- **סקרייפינג וולידציה:** BeautifulSoup, Firecrawl ו-rapidfuzz.\n\nאני הכי נהנה לבנות שירותי Backend ב-Python שמתמודדים עם קלט לא אמין, כמו אתרים משתנים או פלט שגוי ממודלי AI. לכן ולידציה וטיפול במקרי קצה הם חלק גדול מהעבודה שלי. בנוסף, אני עובד כל יום עם סוכני קוד כמו Claude Code.\n\nאשמח לפרט על אחד הפרויקטים שבהם השתמשתי בכלים האלה.",
+          "decision": "rejected",
+          "feedback": "MOCK: דחייה מדומה לבדיקת זרימת הבקרה."
+        },
+        {
+          "attempt": 3,
+          "candidate": "המיומנויות הטכניות העיקריות שלי:\n\n- **שפות:** Python, TypeScript ו-JavaScript. בנוסף למדתי C# ו-.NET בקורס תכנות מונחה עצמים (ציון 98).\n- **Backend ו-Frontend:** FastAPI, React ו-Next.js. אני בונה גם אפליקציית מובייל עם React Native ו-Expo, ובפרופיל הלינקדאין שלי מופיע גם Firebase.\n- **בדיקות ואוטומציה:** pytest ו-Playwright, וכן בדיקות יחידה שרצות offline.\n- **כלי פיתוח:** Git, Docker ו-Bash.\n- **AI ו-Computer Vision:** עבודה עם מודלי שפה כמו Claude ו-GPT, ו-SIFT ו-CLIPSeg בפרויקט ההתנדבות שלי ב-Code4Good.\n- **סקרייפינג וולידציה:** BeautifulSoup, Firecrawl ו-rapidfuzz.\n\nאני הכי נהנה לבנות שירותי Backend ב-Python שמתמודדים עם קלט לא אמין, ולכן ולידציה וטיפול במקרי קצה הם חלק מרכזי בעבודה שלי. אני גם עובד כל יום עם סוכני קוד כמו Claude Code.\n\nאשמח לפרט על אחד הפרויקטים שבהם השתמשתי בכלים האלה.",
+          "decision": "rejected",
+          "feedback": "MOCK: דחייה מדומה לבדיקת זרימת הבקרה."
+        }
+      ],
+      "shown_to_user": "לא התקבלה תשובה מאושרת במסגרת מגבלת שלושת הניסיונות. אפשר לנסח את השאלה מחדש."
+    }
+  ]
+}

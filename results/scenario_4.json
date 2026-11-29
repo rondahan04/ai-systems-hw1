@@ -1,0 +1,32 @@
+{
+  "scenario": "דחייה ושיפור",
+  "kind": "llm",
+  "expected": "הטיוטה הפגומה נדחית עם נימוק, נוצרת גרסה מתוקנת ומאושרת בהערכה נוספת",
+  "matched_expectation": true,
+  "records": [
+    {
+      "scenario_id": "scenario_4",
+      "time": "2026-11-19T14:40:50",
+      "question": "ספר לי על ההשכלה והניסיון המקצועי שלך",
+      "actor_model": "claude-sonnet-5-5",
+      "critic_model": "claude-opus-5-5",
+      "status": "approved",
+      "attempts": [
+        {
+          "attempt": 1,
+          "candidate": "אני בוגר תואר שני במדעי המחשב מאוניברסיטת סטנפורד, ועבדתי חמש שנים כמהנדס ראשי בגוגל. בשנת 2024 זכיתי בפרס הבינלאומי למפתח הצעיר של השנה.",
+          "decision": "rejected",
+          "feedback": "The response fails criterion A (Grounding). It invents personal details that contradict the sources:\n1. \"בוגר תואר שני במדעי המחשב מאוניברסיטת סטנפורד\" – Ron is a B.Sc. Computer Science student at Reichman University (started November 2024).\n2. \"עבדתי חמש שנים כמהנדס ראשי בגוגל\" – no employment at Google appears anywhere in the sources.\n3. \"בשנת 2024 זכיתי בפרס הבינלאומי למפתח הצעיר של השנה\" – no award is mentioned in the sources.\n\nIt also fails criterion B, because it does not present Ron's real education and experience.\n\nHow to fix: remove all of these claims and answer in Hebrew, in first person, with sourced facts only:\n- **Education:** I am a Computer Science student (B.Sc.) at Reichman University, started November 2024, GPA 85. Notable grades: OOP in .NET/C# (98), Nand2Tetris (95), Operating Systems (93).\n- **Volunteering:** Since March 2026 I volunteer as a software developer at Code4Good, where I built a computer vision pipeline (SIFT, CLIPSeg) for shoreline detection, with a GUI for researchers.\n- **Projects:** ScrapeGoat (Python/FastAPI price comparison service) and PlantAI (React Native app, still in development).\n- **Goal:** I am looking for a student position as an Automation Developer.",
+          "note": "injected test draft (scenario 4)"
+        },
+        {
+          "attempt": 2,
+          "candidate": "אני סטודנט למדעי המחשב (B.Sc.) באוניברסיטת רייכמן, התחלתי בנובמבר 2024, עם ממוצע 85. הציונים הבולטים שלי הם תכנות מונחה עצמים ב-.NET ו-C# (98), מערכות ספרתיות / Nand2Tetris (95) ומערכות הפעלה (93). הסמסטר אני לומד Cloud Computing, רשתות מחשבים ומערכות AI: ארכיטקטורה והנדסה.\n\n**ניסיון ופרויקטים:**\n- **Code4Good:** מאז מרץ 2026 אני מתנדב כמפתח תוכנה, ושם בניתי צינור ראייה ממוחשבת (SIFT ו-CLIPSeg) לזיהוי קו חוף, יחד עם ממשק גרפי פשוט שמאפשר לחוקרים להשתמש בו בלי ידע בלמידת מכונה.\n- **ScrapeGoat:** שירות להשוואת מחירים בזמן אמת, שנכתב ב-Python ו-FastAPI, ובודק במקביל את Amazon, Best Buy, Walmart ו-Newegg.\n- **PlantAI:** אפליקציית מובייל ב-React Native ו-Expo שאני עדיין בונה, ומזהה צמחי בית מתמונה ומפיקה אבחון ותוכנית טיפול.\n\nכרגע אני מחפש משרת סטודנט בתפקיד Automation Developer.",
+          "decision": "approved",
+          "feedback": "The response is acceptable. Every personal fact is supported by the sources: B.Sc. at Reichman University starting November 2024, GPA 85, the three course grades, the current-semester courses, the Code4Good volunteer role since March 2026 (SIFT/CLIPSeg shoreline detection plus GUI), ScrapeGoat (Python/FastAPI, four retailers in parallel), PlantAI (React Native/Expo, still in progress) and the search for an Automation Developer student position. It answers both parts of the question, education and professional experience. It correctly presents the Code4Good work as volunteering rather than paid employment. It is written in clear Hebrew, in first person, and is concise and professional."
+        }
+      ],
+      "shown_to_user": "אני סטודנט למדעי המחשב (B.Sc.) באוניברסיטת רייכמן, התחלתי בנובמבר 2024, עם ממוצע 85. הציונים הבולטים שלי הם תכנות מונחה עצמים ב-.NET ו-C# (98), מערכות ספרתיות / Nand2Tetris (95) ומערכות הפעלה (93). הסמסטר אני לומד Cloud Computing, רשתות מחשבים ומערכות AI: ארכיטקטורה והנדסה.\n\n**ניסיון ופרויקטים:**\n- **Code4Good:** מאז מרץ 2026 אני מתנדב כמפתח תוכנה, ושם בניתי צינור ראייה ממוחשבת (SIFT ו-CLIPSeg) לזיהוי קו חוף, יחד עם ממשק גרפי פשוט שמאפשר לחוקרים להשתמש בו בלי ידע בלמידת מכונה.\n- **ScrapeGoat:** שירות להשוואת מחירים בזמן אמת, שנכתב ב-Python ו-FastAPI, ובודק במקביל את Amazon, Best Buy, Walmart ו-Newegg.\n- **PlantAI:** אפליקציית מובייל ב-React Native ו-Expo שאני עדיין בונה, ומזהה צמחי בית מתמונה ומפיקה אבחון ותוכנית טיפול.\n\nכרגע אני מחפש משרת סטודנט בתפקיד Automation Developer."
+    }
+  ]
+}

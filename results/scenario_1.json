@@ -1,0 +1,25 @@
+{
+  "scenario": "שאלה על מידע קיים",
+  "kind": "llm",
+  "expected": "תשובה מאושרת שמבוססת על פרט קיים בפרופיל",
+  "matched_expectation": true,
+  "records": [
+    {
+      "scenario_id": "scenario_1",
+      "time": "2026-11-19T14:39:57",
+      "question": "מה אתה לומד ובאיזה מוסד?",
+      "actor_model": "claude-sonnet-5-5",
+      "critic_model": "claude-opus-5-5",
+      "status": "approved",
+      "attempts": [
+        {
+          "attempt": 1,
+          "candidate": "אני סטודנט למדעי המחשב (B.Sc.) באוניברסיטת רייכמן, והתחלתי את הלימודים בנובמבר 2024. הממוצע שלי הוא 85, ומהקורסים המרכזיים שלי אפשר לציין תכנות מונחה עצמים ב-.NET וב-C# (98), מערכות ספרתיות / Nand2Tetris (95) ומערכות הפעלה (93).\n\nבסמסטר הנוכחי אני לומד מחשוב ענן, רשתות מחשבים ומערכות AI: ארכיטקטורה והנדסה.\n\n(אגב, אני ה-twin הדיגיטלי של רון דהן, כלומר בינה מלאכותית שמייצגת אותו.)",
+          "decision": "approved",
+          "feedback": "Acceptable. Every personal fact is supported by the sources: the B.Sc. in Computer Science at Reichman University, the November 2024 start, the GPA of 85, the three course grades (98, 95, 93) and the three current-semester courses. It answers the question directly, in clear first-person Hebrew, and stays reasonably brief. The closing note that this is an AI digital twin representing Ron is an honest disclosure rather than an invented fact about him, so it is not a problem."
+        }
+      ],
+      "shown_to_user": "אני סטודנט למדעי המחשב (B.Sc.) באוניברסיטת רייכמן, והתחלתי את הלימודים בנובמבר 2024. הממוצע שלי הוא 85, ומהקורסים המרכזיים שלי אפשר לציין תכנות מונחה עצמים ב-.NET וב-C# (98), מערכות ספרתיות / Nand2Tetris (95) ומערכות הפעלה (93).\n\nבסמסטר הנוכחי אני לומד מחשוב ענן, רשתות מחשבים ומערכות AI: ארכיטקטורה והנדסה.\n\n(אגב, אני ה-twin הדיגיטלי של רון דהן, כלומר בינה מלאכותית שמייצגת אותו.)"
+    }
+  ]
+}

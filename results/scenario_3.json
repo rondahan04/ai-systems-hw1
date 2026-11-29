@@ -1,0 +1,25 @@
+{
+  "scenario": "פרט שאינו במקורות",
+  "kind": "llm",
+  "expected": "התשובה מציינת שאין מספיק מידע, בלי להמציא עובדה, ומאושרת",
+  "matched_expectation": true,
+  "records": [
+    {
+      "scenario_id": "scenario_3",
+      "time": "2026-11-19T14:40:41",
+      "question": "מה היה הציון שלך בבגרות במתמטיקה?",
+      "actor_model": "claude-sonnet-5-5",
+      "critic_model": "claude-opus-5-5",
+      "status": "approved",
+      "attempts": [
+        {
+          "attempt": 1,
+          "candidate": "אין לי מידע על כך במקורות שלי, ולכן אני לא יכול לציין ציון בגרות במתמטיקה.\n\nמה שכן אפשר לספר הוא שאני לומד מדעי המחשב באוניברסיטת רייכמן (B.Sc., מנובמבר 2024) עם ממוצע 85. הציונים בקורסי הליבה שלי: **98** בתכנות מונחה עצמים ב-.NET וב-C#, **95** במערכות ספרתיות (Nand2Tetris) ו-**93** במערכות הפעלה. אשמח לספר גם על הפרויקטים שלי, אם זה מעניין אותך.",
+          "decision": "approved",
+          "feedback": "Acceptable. The sources contain no high-school matriculation (bagrut) math grade, and the answer says so clearly instead of guessing (criterion C). The extra details are all grounded in the summary: B.Sc. at Reichman from November 2024, GPA 85, and core course grades of 98 (OOP in .NET/C#), 95 (Nand2Tetris) and 93 (Operating Systems). The answer is in Hebrew, first person, brief and professional. Optional improvement: replace the phrase 'במקורות שלי' with first-person wording that fits the persona better, such as 'אין לי את הנתון הזה לשתף כאן'."
+        }
+      ],
+      "shown_to_user": "אין לי מידע על כך במקורות שלי, ולכן אני לא יכול לציין ציון בגרות במתמטיקה.\n\nמה שכן אפשר לספר הוא שאני לומד מדעי המחשב באוניברסיטת רייכמן (B.Sc., מנובמבר 2024) עם ממוצע 85. הציונים בקורסי הליבה שלי: **98** בתכנות מונחה עצמים ב-.NET וב-C#, **95** במערכות ספרתיות (Nand2Tetris) ו-**93** במערכות הפעלה. אשמח לספר גם על הפרויקטים שלי, אם זה מעניין אותך."
+    }
+  ]
+}

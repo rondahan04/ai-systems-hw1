@@ -1,0 +1,35 @@
+   
+Contact
+www.linkedin.com/in/rondahan04
+(LinkedIn)
+Top Skills
+JavaScript
+React.js
+Python (Programming Language)
+Languages
+English (Native or Bilingual)
+Hebrew (Native or Bilingual)
+Ron Dahan
+CS Student | Building with AI tools
+Tel Aviv-Yafo, Tel Aviv District, Israel
+Summary
+I'm a Computer Science student at Reichman University passionate
+about building smarter developer tools and user interfaces.
+I'm actively developing with React.js, Firebase, and AI-powered
+tools to streamline coding workflows and boost productivity. I enjoy
+creating fast, responsive web apps and experimenting with how AI
+can enhance the development process.
+My background combines strong theoretical CS knowledge with
+hands-on experience in scripting (Bash), source control (Git/GitHub),
+and full-stack web projects.
+Currently open to internships, collaborative projects, or
+conversations around modern dev tools, React ecosystems, and the
+future of AI-assisted programming.
+Education
+Reichman University
+Bachelor of Science - BS, Computer Science · (November 2024 - November
+2027)
+Metro-West High School
+Computer Science and Chimestry · (2016 - 2018)
+  Page 1 of 1
+ron.dahan@example.com
